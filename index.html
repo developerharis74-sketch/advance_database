@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Programming Quiz</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="bg-orb orb1"></div>
+<div class="bg-orb orb2"></div>
+<div class="bg-orb orb3"></div>
+
+<div class="main-wrapper">
+
+    <!-- HOME -->
+    <section id="home-section" class="glass-card">
+        <h3>Advanced Database Quiz</h3>
+        <p class="subtitle">7th Semester Assessment Portal</p>
+
+        <form id="student-form">
+            <div class="input-group">
+                <input type="text" id="rollNo" placeholder="Roll Number">
+                <span class="line"></span>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="studentName" placeholder="Student Name">
+                <span class="line"></span>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="semester" placeholder="Semester">
+                <span class="line"></span>
+            </div>
+
+            <button id="startBtn" disabled>
+                <span>Start Quiz</span>
+            </button>
+        </form>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz-section" class="hidden">
+        <div class="quiz-header">
+            <div class="student-info"></div>
+            <div class="timer-box">
+                ⏳ <span id="time">15:00</span>
+            </div>
+        </div>
+
+        <div id="questions-container" class="questions-grid"></div>
+
+        <button id="submitBtn" class="submit-btn">
+            Submit Quiz
+        </button>
+    </section>
+
+    <!-- RESULT -->
+    <section id="result-section" class="glass-card hidden">
+        <h2>Result Summary</h2>
+        <div id="result-content"></div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
